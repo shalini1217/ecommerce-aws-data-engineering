@@ -1,0 +1,6 @@
+﻿order_id,customer_id,product_id,order_date,quantity,unit_price,payment_method,order_status
+O001,C001,P001,01-08-2026,1,65000,Credit Card,Completed
+O002,C002,P002,01-08-2026,2,30000,UPI,Completed
+O003,C003,P003,02-08-2026,3,2500,Debit Card,Completed
+O004,C001,P004,02-08-2026,2,1500,UPI,Cancelled
+O005,C004,P002,03-08-2026,1,30000,Credit Card,Completed

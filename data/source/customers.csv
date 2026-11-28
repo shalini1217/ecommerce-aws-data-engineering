@@ -1,0 +1,5 @@
+customer_id,customer_name,email,city,state,registration_date
+C001,Ravi Kumar,ravi@gmail.com,Hyderabad,Telangana,15-01-2024
+C002,Anita Sharma,anita@gmail.com,Bangalore,Karnataka,10-02-2024
+C003,John Mathew,john@gmail.com,Chennai,Karnataka,20-03-2024
+C004,Priya Reddy,priya@gmail.com,Vijayawada,Andhra Pradesh,05-04-2024
